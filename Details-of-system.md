@@ -1,0 +1,1 @@
+What technologies are you using? How are you deploying your system? What design decisions have you made? What processes are you using to coordinate your team? This documentation does not need to be extensive but it should provide a good overview of both your system and your team.
