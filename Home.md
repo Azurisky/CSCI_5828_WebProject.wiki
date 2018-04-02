@@ -1,3 +1,3 @@
 Welcome to the CSCI_5828_WebProject wiki!
 
-Iteration planning
+[Iteration planning](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Iteration-planing)
