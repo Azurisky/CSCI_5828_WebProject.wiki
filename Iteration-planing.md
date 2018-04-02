@@ -1,6 +1,6 @@
 ## Iteration planning
 
-Iteration length: 2 weeks <br>
+Length of iteration: 2 weeks <br>
 Number of team members: 4 people <br>
 
 
