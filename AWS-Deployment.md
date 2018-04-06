@@ -1,6 +1,6 @@
 Create EC2 Instance and build up Django project
 
-### Environment setup
+## Environment setup
 [Amazon tutorial](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-django.html#python-django-setup-venv)
 
 1. Create and activate virtual env
@@ -19,15 +19,6 @@ Create EC2 Instance and build up Django project
 (eb-virt)~$ pip freeze
 Django==1.11
 pytz==2018.3
-```
-
-## Upload project from local machine
-
-Using scp or Filezilla
-> ref: http://angus.readthedocs.io/en/2014/amazon/transfer-files-between-instance.html
-
-```shell
-$ scp <local_file_path> ec2-user@ec2-18-219-216-0.us-east-2.compute.amazonaws.com:<remote_file_path>
 ```
 
 ## Run application
