@@ -1,4 +1,5 @@
 ## What is your project all about? What are you trying to achieve?
+Our final goal for our project is to build a recipe sharing forum. In this website, each people can create their own recipe and share with others, furthermore, user can have their pantry and search what recipe will suit their pantry better then they don't need to go out and buy more ingredients! Also, sometimes you probably just don't any idea about what should you cook for dinner, this function will solve your troubles by listing other recipe which can make by ingredients in your pantry.
 
 ## What technologies are you using? 
 We use django as our website's framework and cassandra as our database. The reason that we choose django is because we can use python to develop this website, and most of us are familiar with python. We will also use node.js in the middle to control some event!
@@ -13,4 +14,4 @@ The most important decisions we had made so far is what kinds of framework shoul
 We usually use slack to coordinate our team, because this is more easier than using just pivotal tracker and left all the comment there. But we also use pivotal tracker to record what should we do after discussion and assign task to different person. So far, everyone in our group have done their part really well, we guess we will follow this step to the end.
 
 ## How is work distributed across the team? Who is doing what for each iteration?
-Basically, Chih-wei and Chi are mainly doing the back-end stuff, like setting up the django or cassandra. On the other hand, Yi-chen and 
+Generally, Chih-wei and Chi are mainly doing the back-end stuff, like setting up the django or cassandra. On the other hand, Yi-chen and Xion-len are working on front-end part, like design the login page or the home page for our website. However, in each iteration, we will still discuss what should we do again, maybe Chih-wei and Chi will cover front-end a little bit and sometimes Yi-chen and Xion-len will help building the back-end task. Actaully, who is doing what for each iteration really depend on what is the main goal of the project in that iteration.
