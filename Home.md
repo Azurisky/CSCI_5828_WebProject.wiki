@@ -1,17 +1,37 @@
-Welcome to the CSCI_5828_WebProject wiki!
+## Documentation of EZCOOK17
 
+Go to [EZCOOK17](http://ec2-18-219-216-0.us-east-2.compute.amazonaws.com:8080/)
 
+## About EZCOOK17
 
-## Overviews
+EZCOOK17 is a social platform that people can easily share the recipe and cooking thoughts. In this website, each people can create their own recipe and share with others, furthermore, user can have their pantry and search what recipe will suit their pantry better then they don't need to go out and buy more ingredients! Also, sometimes you probably just don't any idea about what should you cook for dinner, this function will solve your troubles by listing other recipe which can make by ingredients in your pantry.
 
-[Details of system](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Details-of-system)
+---
 
-## Iteration Planning
+## Iteration Planning and Contributions
 
 [Iteration planning](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Iteration-planing)
 
-## Contributions
 
-[Iteration 1]()
+## Deploment
+
+- AWS
 
 
+## Technologies
+
+- Backend: Django Framework(Python) + Node.js
+- Database: Apache Cassandra
+- Frontend: HTML, CSS, JQuery
+
+
+## Team Coordination
+
+- [Pivotal](https://pivotal.io/) : Issue Tracker
+
+- [Slack](https://slack.com/) : Communication and Sharing thoughts
+
+
+## Details
+
+[Details of system](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Details-of-system)
