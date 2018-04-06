@@ -99,5 +99,5 @@ $ scp <local_file_path> ec2-user@ec2-18-219-216-0.us-east-2.compute.amazonaws.co
     python manage.py runserver 0.0.0.0:8080
     ```
 
-    When the application is successfully running, [detach the screen](#detach_screen) to leave it runs at the background
+    When the application is successfully running, [detach the screen](#detach_screen) to leave the program running at the background
     
