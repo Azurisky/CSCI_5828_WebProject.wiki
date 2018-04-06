@@ -16,6 +16,7 @@ EZCOOK17 is a social platform that people can easily share the recipe and cookin
 ## Deployment
 
 - [AWS Deployment](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/AWS-Deployment)
+- [Access AWS through SSH](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/SSH-to-AWS-Instance)
 
 
 ## Technologies
