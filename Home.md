@@ -13,9 +13,9 @@ EZCOOK17 is a social platform that people can easily share the recipe and cookin
 [Iteration planning](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Iteration-planing)
 
 
-## Deploment
+## Deployment
 
-- AWS
+- [AWS Deployment](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/AWS-Deployment)
 
 
 ## Technologies
