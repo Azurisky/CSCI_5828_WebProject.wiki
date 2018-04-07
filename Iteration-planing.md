@@ -3,19 +3,21 @@
 Length of iteration: 2 weeks (10 business days) <br>
 Number of team members: 4 people <br>
 
-####  Daily Burn-down chart 
 
 
+###  Daily Burn-down chart 
 
-* #### Iteration 1
+![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/Picture1.png)
 
-***
-
-* #### Iteration 2
+* ### Iteration 1: 2 - 8.Apr
 
 ***
 
-* #### Iteration 3
+* ### Iteration 2: 9 - 15.Apr
+
+***
+
+* ### Iteration 3: 16 - 22.Apr
 
 ***
 
