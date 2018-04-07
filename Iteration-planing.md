@@ -20,7 +20,7 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
   As a user, we want to log in to view our profile. (3 points) - Yi-Chen, Chi Chen, Chih-wei
   * Create user sign up/login view. (3 p)
-  * Determine the dashboard after login. (3 p)
+  * Determine the dashboard after login. (2 p)
 
 
   ####  Daily Burn-down chart 
