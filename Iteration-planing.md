@@ -2,27 +2,45 @@
 
 Length of iteration: 2 weeks (10 business days) <br>
 Number of team members: 4 people <br>
+Our estimated conversion factor: 0.5 <br>
+So our velocity is: 20 <br>
+
+We have 60 points defined in our user stories, so 60/20 = 3 iterations.
+
+***
+
+* ### Iteration 1: Mar.23 - Apr.8
+
+  #### User Stories
+
+  As a user, we want to sign up our account. (3 points) - Yi-Chen, Chi Chen, Xiaolan
+  * Create database and connect to aws. (3 p) 
+  * Store user information to database. (3 p)
+  * Create user sign up/login view. (3 p)
+
+  As a user, we want to log in to view our profile. (3 points) - Yi-Chen, Chi Chen, Chih-wei
+  * Create user sign up/login view. (3 p)
+  * Determine the dashboard after login. (3 p)
 
 
-
-###  Daily Burn-down chart 
+  ####  Daily Burn-down chart 
 
 ![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/Picture1.png)
+***
 
-* ### Iteration 1: 2 - 8.Apr
+* ### Iteration 2: Apr.9 - Apr.20
+
+
+  plan to complete 6 points of user story.
 
 ***
 
-* ### Iteration 2: 9 - 15.Apr
-
-***
-
-* ### Iteration 3: 16 - 22.Apr
-
-***
+* ### Iteration 3: Apr.21 - May.6
 
 
-|Iteration|Ideal Velocity|Actual Velocity|Number of iterations|
-| ----- | ----- | ----- | ----- |
-|Iteration 1| 40 | 20| 3|
+  plan to complete 5 points of user story.
+
+
+
+
 
