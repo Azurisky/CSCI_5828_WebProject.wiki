@@ -31,14 +31,14 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 * ### Iteration 2: Apr.9 - Apr.20
 
 
-  plan to complete 6 points of user story.
+  plan to complete 15 points of user story.
 
 ***
 
 * ### Iteration 3: Apr.21 - May.6
 
 
-  plan to complete 5 points of user story.
+  plan to complete 15 points of user story.
 
 
 
