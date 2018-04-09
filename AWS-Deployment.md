@@ -68,7 +68,7 @@ pytz==2018.3
     $ screen
     ```
 
-    - <a name="attach_screen"></a>Access an existing screen
+    - <a name="attach_screen"></a>Attach an existing screen
 
     ```shell
     # attach the screen
