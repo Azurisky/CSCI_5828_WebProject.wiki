@@ -21,7 +21,7 @@ $ <cassandra folder>/bin/nodetool status
 
 ### CQL
 
-<update later>
+//update later
 
 ref: https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlReferenceTOC.html
 
