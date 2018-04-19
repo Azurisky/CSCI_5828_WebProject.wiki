@@ -30,8 +30,21 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
 * ### Iteration 2: Apr.9 - Apr.20
 
-
   plan to complete 15 points of user story.
+
+  #### User Stories
+
+  As a user, we want to have my own post list. (3 points) - Chi Chen, Xiaolan
+  * Create user main profile view. (3 p)
+
+
+  As a admin, I want to see users activities. (3 points) - Yi-Chen, Chi Chen
+  * Create user post list view without edit and add functions. (3 p)
+
+  Connect django to cassandra. (3 points) - Chi Chen, Chih-wei
+  * Connect django to cassandra. (3 p)
+
+
 
 ***
 
@@ -39,7 +52,6 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
 
   plan to complete 15 points of user story.
-
 
 
 
