@@ -41,12 +41,15 @@ CREATE TABLE ezcook17.user (
     ingredients map<uuid, float>);
 
 CREATE TABLE ezcook17.recipe (
-    id uuid PRIMARY KEY,
+    id uuid,
+    pk int,
     title text,
     content text,
     owner text,
+    ingredients map<uuid, float>,
     post_time timestamp,
-    ingredients map<uuid, float>);
+    PRIMARY KEY (id, pk)
+)WITH CLUSTERING ORDER BY (pk ASC);
 
 CREATE TABLE ezcook17.ingredient (
     id uuid PRIMARY KEY,
