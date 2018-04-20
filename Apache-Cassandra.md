@@ -31,14 +31,15 @@ ref: https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlReferenceTOC.html
 ```sql
 CREATE KEYSPACE EZCOOK17 with REPLICATION={'class': 'SimpleStrategy', 'replication_factor': 1};
 CREATE TABLE ezcook17.user (
-    id uuid PRIMARY KEY,
+    id int,
     lastname text,
     firstname text,
     username text,
     password text,
     admin boolean,
     favorite set<uuid>,
-    ingredients map<uuid, float>);
+    ingredients map<text, float>,
+    PRIMARY KEY(id, username));
 
 CREATE TABLE ezcook17.recipe (
     id uuid,
