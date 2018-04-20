@@ -45,7 +45,7 @@ CREATE TABLE ezcook17.recipe (
     title text,
     content text,
     owner text,
-    post_time timestamps,
+    post_time timestamp,
     ingredients map<uuid, float>);
 
 CREATE TABLE ezcook17.ingredient (
