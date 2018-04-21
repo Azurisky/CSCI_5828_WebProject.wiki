@@ -25,8 +25,7 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
   ####  Daily Burn-down chart 
 
-![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/Picture1.png)
-***
+![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/1iteration.png)
 
 * ### Iteration 2: Apr.9 - Apr.20
 
@@ -44,7 +43,7 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
   Connect django to cassandra. (3 points) - Chi Chen, Chih-wei
   * Connect django to cassandra. (3 p)
 
-
+![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/iter2.png)
 
 ***
 
