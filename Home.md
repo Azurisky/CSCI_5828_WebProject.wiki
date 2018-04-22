@@ -1,6 +1,6 @@
 ## Documentation of EZCOOK17
 
-Go to [EZCOOK17](http://ec2-18-219-216-0.us-east-2.compute.amazonaws.com:8080/home/)
+Go to [EZCOOK17](http://ec2-18-188-178-199.us-east-2.compute.amazonaws.com:8080/home/)
 
 ## About EZCOOK17
 
