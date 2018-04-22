@@ -24,7 +24,7 @@ EZCOOK17 is a social platform that people can easily share the recipe and cookin
 - Backend: 
     - Django Framework(Python) : Communication with Database
     - jQuery : Communication with Frontend UI
-- Database: Apache Cassandra
+- Database: [Apache Cassandra](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Apache-Cassandra)
 - Frontend: HTML, CSS, JQuery
 
 - [Django Setup](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Django-setup)
