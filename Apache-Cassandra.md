@@ -30,6 +30,7 @@ ref: https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlReferenceTOC.html
 
 ```sql
 CREATE KEYSPACE EZCOOK17 with REPLICATION={'class': 'SimpleStrategy', 'replication_factor': 1};
+
 CREATE TABLE ezcook17.user (
     id int,
     lastname text,
@@ -42,7 +43,7 @@ CREATE TABLE ezcook17.user (
     PRIMARY KEY(id, username));
 
 CREATE TABLE ezcook17.recipe (
-    id uuid,
+    id int,
     pk int,
     title text,
     content text,
@@ -50,11 +51,12 @@ CREATE TABLE ezcook17.recipe (
     ingredients map<uuid, float>,
     post_time timestamp,
     PRIMARY KEY (id, pk)
-)WITH CLUSTERING ORDER BY (pk ASC);
+)WITH CLUSTERING ORDER BY (pk DESC);
 
 CREATE TABLE ezcook17.ingredient (
     id uuid PRIMARY KEY,
     name text,
     category text,
     for list<uuid>);
+
 ```
