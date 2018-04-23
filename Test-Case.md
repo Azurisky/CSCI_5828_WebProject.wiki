@@ -1,4 +1,3 @@
-# Test Case
 In test case part, we use unittest and selenium to write the test case. First, we will build a firefox browser by the code below. 
 ```
     def setUp(self):
