@@ -28,6 +28,7 @@ EZCOOK17 is a social platform that people can easily share the recipe and cookin
 - Frontend: HTML, CSS, JQuery
 
 - [Django Setup](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Django-setup)
+- [Django Cassandra Engine](https://github.com/Azurisky/CSCI_5828_WebProject/wiki/Django-Cassandra-Engine)
 
 
 ## Team Coordination
