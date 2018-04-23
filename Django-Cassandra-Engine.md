@@ -58,7 +58,33 @@ class RecipeModel(DjangoCassandraModel):
     post_time = columns.DateTime()
 ```
 
-- Run ./manage.py sync_cassandra to sync your models with Cassandra. 
-The script will create the keyspace and tables for you
+Django Cassandra Engine will create keyspace and tables for you and map the model to database. For more detail about Database type click [here](http://cqlengine.readthedocs.io/en/latest/topics/models.html#column-types)
 
-Django supports multiple Database. For our project, we use Cassandra as secondary Database.
+- Run ./manage.py sync_cassandra to sync your models with Cassandra. 
+
+You'll see:
+```
+Creating keyspace db..
+Syncing ezcook17.models.UserModel
+```
+
+---
+
+How we use it in Ezcook17:
+
+By integrating this library, we are likely able to use Django in the same way as we use django's db lib. Django Cassandra Engine provides helpful API to interact with cassandra and then create objects for us. We don't need to create cql by ourself to access the db. 
+
+Example: More model method click [here](http://cqlengine.readthedocs.io/en/latest/topics/models.html#model-methods)
+
+```python
+# get user object by selecting username
+user = UserModel.objects.filter(username=str(request.user)).get() 
+
+# create model and insert data into database 
+post_model = RecipeModel.objects.create(id = uuid.uuid1(), title=post.title, content=post.content, owner=str(request.user), post_time=datetime.now())
+
+# get all data from the table
+posts = RecipeModel.objects.all()
+```
+
+Django supports multiple Database. For our project, we use Cassandra as secondary Database because Django Cassandra Engine hasn't yet support authenticate user. We still need to store the user in some relation db to work with Django's authentication system.
