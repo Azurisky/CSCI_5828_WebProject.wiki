@@ -41,32 +41,31 @@ ref: https://docs.datastax.com/en/cql/3.3/cql/cql_reference/cqlReferenceTOC.html
 ```sql
 CREATE KEYSPACE EZCOOK17 with REPLICATION={'class': 'SimpleStrategy', 'replication_factor': 1};
 
-CREATE TABLE ezcook17.user (
-    id int,
-    lastname text,
-    firstname text,
-    username text,
-    password text,
+CREATE TABLE ezcook17.user_model (
+    id uuid PRIMARY KEY,
     admin boolean,
     favorite set<uuid>,
-    ingredients map<text, float>,
-    PRIMARY KEY(id, username));
+    firstname text,
+    lastname text,
+    password text,
+    stock map<text, float>,
+    username text
+)
 
-CREATE TABLE ezcook17.recipe (
-    id int,
-    pk int,
-    title text,
-    content text,
-    owner text,
-    ingredients map<uuid, float>,
-    post_time timestamp,
-    PRIMARY KEY (id, pk)
-)WITH CLUSTERING ORDER BY (pk DESC);
-
-CREATE TABLE ezcook17.ingredient (
+CREATE TABLE ezcook17.recipe_model (
     id uuid PRIMARY KEY,
+    content text,
+    ingredients map<text, float>,
+    owner text,
+    post_time timestamp,
+    title text
+) 
+
+CREATE TABLE ezcook17.ingredient_model (
+    id uuid,
     name text,
     category text,
-    for list<uuid>);
-
+    usedby list<uuid>,
+    PRIMARY KEY (id, name)
+)
 ```
