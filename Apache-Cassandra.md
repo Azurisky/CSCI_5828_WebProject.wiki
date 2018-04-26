@@ -1,5 +1,15 @@
 # Cassandra
 
+### Installation
+
+MAC OS
+
+```
+$ brew install cassandra
+```
+Files location: /usr/local/Cellar/cassandra
+
+
 ### Start the Server
 
 ```
