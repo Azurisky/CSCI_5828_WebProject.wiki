@@ -60,7 +60,7 @@ class RecipeModel(DjangoCassandraModel):
 
 Django Cassandra Engine will create keyspace and tables for you and map the model to database. For more detail about Database type click [here](http://cqlengine.readthedocs.io/en/latest/topics/models.html#column-types)
 
-- Run ./manage.py sync_cassandra to sync your models with Cassandra. 
+- Run `./manage.py sync_cassandra` to sync your models with Cassandra. 
 
 You'll see:
 ```
