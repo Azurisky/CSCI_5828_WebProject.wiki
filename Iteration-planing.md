@@ -52,6 +52,20 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
   plan to complete 15 points of user story.
 
+  User Stories:
+
+  As a user, I want to see recipe recommendation from the ingredients in My stock. (3 points) - Chi Chen, Xiaolan
+
+  Create user main profile view page. (3 p) - Yi-chen, Xiaolan
+
+  As a user, I want to see other user's post list. (3 points) - Yi-Chen, Chi Chen
+
+  Create user post list view with edit and add functions. (3 p)- Chi Chen, Chih-wei
+
+  Fix server issues. (3 points) - Chi Chen, Chih-wei
+  
+  Fix bugs. (3 points)
+
 #### Daily Burn-down chart
 
 ![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/iter4.png)
