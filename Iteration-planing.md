@@ -64,7 +64,9 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
   Fix server issues. (3 points) - Chi Chen, Chih-wei
   
-  Fix bugs. (3 points)
+  Fix bugs. (3 points) - Chi Chen, Chih-wei
+ 
+  Improve the web site style by deploying CSS package. (3 points) - Yi-Chen, Xiaolan
 
 #### Daily Burn-down chart
 
