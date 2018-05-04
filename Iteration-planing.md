@@ -52,7 +52,8 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
   plan to complete 15 points of user story.
 
-Daily Burn-down chart
+###Daily Burn-down chart
+
 ![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/iter4.png)
 
 
