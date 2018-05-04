@@ -47,11 +47,12 @@ We have 60 points defined in our user stories, so 60/20 = 3 iterations.
 
 ***
 
-* ### Iteration 3: Apr.21 - May.6
+* ### Iteration 3: Apr.21 - May.3
 
 
   plan to complete 15 points of user story.
 
-
+Daily Burn-down chart
+![](https://github.com/cxlisolaf/CSCI-5828-Foundation-of-Software-Engineering/blob/master/iter4.png)
 
 
